@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <title>Privacy Policy - Ludo Master Pro</title>
+    <style>
+        :root {
+            --primary: #6366f1;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --header-bg: #0f172a;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-main);
+            background-color: var(--bg);
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .card {
+            background: var(--card-bg);
+            padding: 2.5rem;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.05), 0 8px 10px -6px rgba(0,0,0,0.05);
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        h1 {
+            font-size: 1.75rem;
+            font-weight: 800;
+            color: var(--header-bg);
+            margin: 0;
+            letter-spacing: -0.025em;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 0.875rem;
+            padding: 0.625rem 1.25rem;
+            border-radius: 0.75rem;
+            background: #eef2ff;
+            transition: all 0.2s ease;
+        }
+        .back-link:hover {
+            background: var(--primary);
+            color: #fff;
+            transform: translateY(-1px);
+        }
+        h2 {
+            font-size: 1.25rem;
+            color: var(--header-bg);
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+        p, li {
+            font-size: 1rem;
+            color: var(--text-muted);
+            margin-bottom: 1.25rem;
+        }
+        ul {
+            padding-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .last-updated {
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.5rem;
+        }
+        .contact-box {
+            background: #f1f5f9;
+            padding: 1.5rem;
+            border-radius: 1rem;
+            margin-top: 3rem;
+        }
+        .contact-box p {
+            margin-bottom: 0;
+            font-weight: 600;
+            color: var(--header-bg);
+        }
+        footer {
+            text-align: center;
+            padding: 3rem 0;
+            font-size: 0.875rem;
+            color: var(--text-muted);
+        }
+        @media (max-width: 640px) {
+            .card { padding: 1.5rem; }
+            header { flex-direction: column; align-items: flex-start; gap: 1rem; }
+            h1 { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <header>
+                <div>
+                    <div class="last-updated">Effective Date: May 24, 2024</div>
+                    <h1>Privacy Policy</h1>
+                </div>
+                <a href="index.html" class="back-link">← Return to Game</a>
+            </header>
+
+            <p>Welcome to <strong>Ludo Master Pro</strong>. This Privacy Policy explains how we handle your information when you play our game.</p>
+
+            <h2>1. No Personal Data Collection</h2>
+            <p>Ludo Master Pro is designed with a "Privacy First" philosophy. We do not require you to register an account, and we do not collect, store, or transmit any personal identification information (PII) such as:</p>
+            <ul>
+                <li>Full names or usernames</li>
+                <li>Email addresses or phone numbers</li>
+                <li>Physical addresses or location data</li>
+                <li>Contacts or media files</li>
+            </ul>
+
+            <h2>2. Local Data Storage</h2>
+            <p>The application uses your device's <strong>Local Storage</strong> solely to enhance your gameplay experience. The following data remains strictly on your device:</p>
+            <ul>
+                <li><strong>Game Statistics:</strong> Win/loss records for the "Hall of Fame" leaderboard.</li>
+                <li><strong>User Preferences:</strong> Your choices for Dark Mode, Sound Effects, and Haptic Feedback.</li>
+                <li><strong>Game State:</strong> Temporary storage to allow you to resume an active match.</li>
+            </ul>
+            <p>This data is never uploaded to our servers and is lost if you clear your browser cache or uninstall the application.</p>
+
+            <h2>3. Device Permissions</h2>
+            <p>Our app may request specific permissions to provide game features:</p>
+            <ul>
+                <li><strong>Vibration:</strong> Used for haptic feedback during dice rolls and token captures.</li>
+                <li><strong>Audio:</strong> Used to play game sound effects and ambient music.</li>
+            </ul>
+
+            <h2>4. Data Deletion</h2>
+            <p>Because we do not store your data on our servers, "deleting" your data is entirely within your control. You can reset your statistics within the app's "Hall of Fame" section or clear your browser/app data in your device settings to remove all locally stored information.</p>
+
+            <h2>5. Third-Party Services & Advertisements</h2>
+            <p>Ludo Master Pro is a clean, premium experience. We do not use third-party tracking SDKs, analytics providers, or behavioral advertising networks that monitor your activity across other apps or websites.</p>
+
+            <h2>6. Children’s Privacy</h2>
+            <p>Our game is family-friendly and does not collect any information from users, including children. We are fully compliant with the Children's Online Privacy Protection Act (COPPA) and international privacy standards.</p>
+
+            <h2>7. Security</h2>
+            <p>Since no data is transmitted to an external server, the security of your game data is protected by your device's own security features.</p>
+
+            <h2>8. Changes to this Policy</h2>
+            <p>We may update this policy occasionally. Any changes will be reflected by the "Last Updated" date at the top of this page.</p>
+
+            <div class="contact-box">
+                <p>Questions? Contact our Privacy Team:</p>
+                <a href="mailto:support@khelobharat.com" style="color: var(--primary); text-decoration: none; font-weight: 700;">support@khelobharat.com</a>
+            </div>
+        </div>
+
+        <footer>
+            &copy; 2024 Khelo Bharat - Ludo Master Pro. All rights reserved.
+        </footer>
+    </div>
+</body>
+</html>
